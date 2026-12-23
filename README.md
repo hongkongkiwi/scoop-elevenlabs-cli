@@ -57,7 +57,7 @@ elevenlabs-cli tts "Scoop install is working" --output hello.mp3
 | Repository | Purpose | README |
 | --- | --- | --- |
 | [hongkongkiwi/elevenlabs-cli](https://github.com/hongkongkiwi/elevenlabs-cli) | Main CLI source and release pipeline | [Open](https://github.com/hongkongkiwi/elevenlabs-cli/blob/main/README.md) |
-| [hongkongkiwi/homebrew-elevenlabs-cli](https://github.com/hongkongkiwi/homebrew-elevenlabs-cli) | macOS/Linux Homebrew tap | [Open](https://github.com/hongkongkiwi/homebrew-elevenlabs-cli/blob/main/README.md) |
+| [hongkongkiwi/homebrew-tap](https://github.com/hongkongkiwi/homebrew-tap) | macOS/Linux Homebrew tap | [Open](https://github.com/hongkongkiwi/homebrew-tap/blob/main/README.md) |
 | [hongkongkiwi/action-elevenlabs-cli](https://github.com/hongkongkiwi/action-elevenlabs-cli) | GitHub Actions integration | [Open](https://github.com/hongkongkiwi/action-elevenlabs-cli/blob/main/README.md) |
 | [hongkongkiwi/elevenlabs-cli-skill](https://github.com/hongkongkiwi/elevenlabs-cli-skill) | AI-agent skill package | [Open](https://github.com/hongkongkiwi/elevenlabs-cli-skill/blob/main/README.md) |
 
